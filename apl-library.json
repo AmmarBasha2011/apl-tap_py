@@ -1,20 +1,20 @@
 {
-  "name": "tap_py",
-  "package": "tap.py",
-  "version": "1.0.0",
-  "title": "مكتبة tap_py — مكتبة tap للغة APL للغة APL",
-  "description": "مكتبة tap للغة APL. كلمات عربية للغة APL تلف حزمة tap.",
-  "entry": "tap_py_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tap.py"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tap_py"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tap_py"
+ "name": "tap_py",
+ "package": "tap.py",
+ "version": "1.0.0",
+ "title": "مكتبة tap_py للغة APL",
+ "description": "مكتبة tap للغة APL. كلمات عربية للغة APL تلف حزمة tap.",
+ "entry": "tap_py_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tap.py"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tap_py"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tap_py"
 }
