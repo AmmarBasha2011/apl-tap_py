@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tap_py للغة APL
 
 مكتبة tap للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tap`.
